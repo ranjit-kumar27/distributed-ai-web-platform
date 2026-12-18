@@ -441,3 +441,7 @@ The platform can be further enhanced in the following areas:
 - **Preview Lifecycle Management:** Improve preview lifecycle management with automatic idle-pod replenishment and resource allocation.
 
 - **CI/CD Automation:** Implement CI/CD pipelines to automate testing, building, and deployment of microservices.
+
+## 👨‍💻 Developed By
+
+**Ranjit Kumar**
