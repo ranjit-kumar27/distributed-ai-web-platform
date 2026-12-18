@@ -5,34 +5,34 @@ An AI-powered SaaS platform that transforms natural language prompts into fully 
 
 Inspired by platforms like Bolt.new, this project is built from the ground up, covering the complete application generation lifecycle — from LLM orchestration and AI-powered code generation to containerized execution in isolated Kubernetes pods..
 
-🛠️ Tech Stack
-Backend
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,spring" alt="Java, Spring Boot" />
-</p>
 
-AI Integration
-Spring AI
-LLM Orchestration
-Messaging
-<p align="left">
-<img src="https://skillicons.dev/icons?i=kafka" alt="Apache Kafka" />
-</p>
+## 🛠️ Tech Stack
 
-Frontend
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react" alt="React" />
-</p>
+**Backend**
+ 
+![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4-brightgreen?style=for-the-badge&logo=springboot&logoColor=white)
 
-Containerization & Orchestration
-<p align="left">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker, Kubernetes" />
-</p>
+**AI Integration**
 
-DevOps
-<p align="left">
-<img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" />
-</p>
+![Spring AI](https://img.shields.io/badge/Spring_AI-LLM_Orchestration-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+**Messaging**
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-Choreography_Saga-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white)
+
+**Containerization & Orchestration**
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-GKE-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+**DevOps**
+
+![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 
 ## Architectural Evolution
 
