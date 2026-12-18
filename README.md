@@ -1,5 +1,5 @@
 
-# ⚡ Distributed App Generation Platform
+# ⚡ Ddistributed-ai-web-platform
 
 An AI-powered SaaS platform that transforms natural language prompts into fully functional, runnable web applications with live previews.
 
@@ -48,4 +48,24 @@ The original implementation of the AI-powered application builder, developed usi
 
 The redesigned implementation, built using six independent Java microservices to address distributed-systems challenges such as eventual consistency, reliable messaging, service-to-service authentication, and Kubernetes-based workload isolation.
 
-**Repository:** [Distributed AI App Builder](https://github.com/ranjit-kumar27/distributed-ai-web-platform)
+## Microservices
+
+| Component | Responsibilities |
+|---|---|
+| **API Gateway** | Acts as the single entry point for client requests. Handles request routing, JWT validation at the gateway level, and forwarding requests to the appropriate downstream services. |
+| **Config Service** | Provides centralized externalized configuration management, allowing configuration properties to be maintained independently of individual service deployments. |
+| **Account Service** | Manages user authentication, billing, and subscription lifecycles. Integrates with Stripe webhooks to maintain subscription state based on verified payment events rather than client-provided information. |
+| **Intelligence Service** | Integrates with Large Language Models (LLMs) to process user requests, generate code, and stream AI-generated responses to the client. |
+| **Workspace Service** | Owns project and project-member management, object storage integration through MinIO, and the end-to-end lifecycle of live-preview deployments. |
+| **Discovery Service** | Provides service registration and discovery through Netflix Eureka in local development environments. Eureka is excluded from production deployments, where Kubernetes DNS provides native service discovery. |
+| **common-lib** | Shared internal library providing reusable security and exception-handling components to maintain consistency across microservices. |
+
+The following diagram illustrates the overall architecture of the AI Website Building Platform, including microservices communication, AI orchestration, event-driven messaging, storage infrastructure, and Kubernetes-based preview environments.
+
+<p align="center">
+  <img src="docs/system-architecture.webp"
+       alt="AI Website Building Platform Architecture"
+       width="100%" />
+</p>
+
+
