@@ -5,13 +5,13 @@ An AI-powered SaaS platform that transforms natural language prompts into fully 
 
 Inspired by platforms like Bolt.new, this project is built from the ground up, covering the complete application generation lifecycle — from LLM orchestration and AI-powered code generation to containerized execution in isolated Kubernetes pods..
 
-####🛠️ Tech Stack
+🛠️ Tech Stack
 Backend
 <p align="left">
 <img src="https://skillicons.dev/icons?i=java,spring" alt="Java, Spring Boot" />
 </p>
 
-####AI Integration
+AI Integration
 Spring AI
 LLM Orchestration
 Messaging
@@ -19,17 +19,17 @@ Messaging
 <img src="https://skillicons.dev/icons?i=kafka" alt="Apache Kafka" />
 </p>
 
-####Frontend
+Frontend
 <p align="left">
 <img src="https://skillicons.dev/icons?i=react" alt="React" />
 </p>
 
-####Containerization & Orchestration
+Containerization & Orchestration
 <p align="left">
 <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker, Kubernetes" />
 </p>
 
-####DevOps
+DevOps
 <p align="left">
 <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" />
 </p>
