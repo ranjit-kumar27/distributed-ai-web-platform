@@ -1,5 +1,5 @@
 
-# ⚡ Ddistributed-ai-web-platform
+# ⚡ Distributed-ai-web-platform
 
 An AI-powered SaaS platform that transforms natural language prompts into fully functional, runnable web applications with live previews.
 
